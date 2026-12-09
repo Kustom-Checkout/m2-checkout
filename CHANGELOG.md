@@ -1,5 +1,22 @@
 # Changelog
 
+## 3.2.0 / 2026-12-09
+
+### Affected packages
+
+| Package                         | From   | To     |
+|---------------------------------|--------|--------|
+| kustom/module-kco               | 12.5.1 | 12.6.0 |
+
+### Breaking changes
+* None
+
+### Features / changes
+* KUSTOM-103: New command `bin/magento kustom:kco:push <kustom_order_id>` runs the push for an order Kustom stopped pushing for, including orders older than 48 hours
+
+### Fixes
+* None
+
 ## 3.1.1 / 2026-12-09
 
 ### Affected packages
