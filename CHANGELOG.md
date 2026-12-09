@@ -1,5 +1,24 @@
 # Changelog
 
+## 3.1.1 / 2026-12-09
+
+### Affected packages
+
+| Package                         | From   | To     |
+|---------------------------------|--------|--------|
+| kustom/module-kco               | 12.5.0 | 12.5.1 |
+| kustom/module-kss               | 3.2.2  | 3.2.3  |
+
+### Breaking changes
+* None
+
+### Features / changes
+* None
+
+### Fixes
+* KUSTOM-130: Fixed "Shipping method does not match" and double shipping fees when Kustom Shipping Assistant (KSS) is turned off while a checkout is open
+* KUSTOM-125: Fixed the shipping method mismatch error when a customer returns from the cart and pays
+
 ## 3.1.0 / 2026-11-26
 
 ### Affected packages
